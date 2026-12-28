@@ -1,0 +1,15 @@
+# Tudo da família de quem usa fica nesta pasta e nunca vai para o GitHub
+minha-familia/
+*.ged
+*.gedcom
+*.pdf
+*.jpg
+*.jpeg
+*.heic
+*.mp3
+*.m4a
+*.ogg
+*.opus
+arvore*.html
+__pycache__/
+.DS_Store
